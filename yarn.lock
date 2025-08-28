@@ -12652,6 +12652,11 @@ keyboardjs@2.7.0:
   resolved "https://registry.yarnpkg.com/keyboardjs/-/keyboardjs-2.7.0.tgz#d4f6a56d9f3f1822d7383c6d2d39b12f534ffb2c"
   integrity sha512-3tiQuAoLM1M5Xyo/eQVaqsq9joByTRkB0Byga+0S7BYJvY4HIlfW0SofOj4a20YSAFjv0SIFU/lw+Qjp6KYHPA==
 
+keystrokes@1.0.0:
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/keystrokes/-/keystrokes-1.0.0.tgz#2074697260c9a0d8097025c9d4632f6bc9654c55"
+  integrity sha512-k3BSqX9EP+VYZGNiEk3IPkN7YIPuNCLTDaRjCb9RB4H0u7Pf/cFHfOzsRM40TCf5Nd6G+84w/WBwRmtK18YZ5w==
+
 kind-of@^3.0.2, kind-of@^3.0.3, kind-of@^3.2.0:
   version "3.2.2"
   resolved "https://registry.yarnpkg.com/kind-of/-/kind-of-3.2.2.tgz#31ea21a734bab9bbb0f32466d893aea51e4a3c64"
